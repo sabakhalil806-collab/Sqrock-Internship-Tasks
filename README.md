@@ -18,4 +18,4 @@ Each task lives in its own folder with source code, a README and screenshots.
 Python · Pandas · NumPy · Matplotlib · Seaborn · Scikit-learn · XGBoost · LightGBM · Statsmodels · Gradio · Jupyter Notebook
 
 ## Author
-**[YOUR NAME]** – [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) · [GitHub](https://github.com/YOUR-USERNAME)
+**Saba Khalil** – [LinkedIn](https://www.linkedin.com/in/saba-khalil-916947450) · [GitHub](https://github.com/sabakhalil806-collab)
