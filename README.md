@@ -1,0 +1,21 @@
+# Sqrock IT Solutions – Internship Tasks
+
+Projects completed as part of the **[Sqrock IT Solutions](https://www.linkedin.com/company/sqrock-it-solutions/)** internship.
+Each task lives in its own folder with source code, a README and screenshots.
+
+| # | Task | Status | Folder |
+|---|------|--------|--------|
+| 1 | Sales Forecasting System | ✅ Done | [Task-01-Sales-Forecasting-System](./Task-01-Sales-Forecasting-System) |
+| 2 | Coming soon | ⏳ | – |
+| 3 | Coming soon | ⏳ | – |
+| 4 | Coming soon | ⏳ | – |
+| 5 | Coming soon | ⏳ | – |
+| 6 | Coming soon | ⏳ | – |
+| 7 | Coming soon | ⏳ | – |
+| 8 | Coming soon | ⏳ | – |
+
+## Tech stack
+Python · Pandas · NumPy · Matplotlib · Seaborn · Scikit-learn · XGBoost · LightGBM · Statsmodels · Gradio · Jupyter Notebook
+
+## Author
+**[YOUR NAME]** – [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) · [GitHub](https://github.com/YOUR-USERNAME)
