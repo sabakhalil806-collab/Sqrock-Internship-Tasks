@@ -14,7 +14,14 @@
 
 🏢 **Sqrock IT Solutions – Internship Project**
 
-[📊 Results](#-model-results) · [💡 Insights](#-business-insights) · [🖼️ Gallery](#️-gallery) · [🚀 Run It](#-run-it)
+<p align="center">
+  <a href="https://github.com/sabakhalil806-collab/Sqrock-Internship-Tasks/blob/main/Task-03-Customer-Churn-Prediction/README.md#-overview"><img src="https://img.shields.io/badge/🎯_Overview-3498db?style=for-the-badge" alt="🎯 Overview" /></a>
+  <a href="https://github.com/sabakhalil806-collab/Sqrock-Internship-Tasks/blob/main/Task-03-Customer-Churn-Prediction/README.md#-model-results"><img src="https://img.shields.io/badge/📊_Results-8e44ad?style=for-the-badge" alt="📊 Results" /></a>
+  <a href="https://github.com/sabakhalil806-collab/Sqrock-Internship-Tasks/blob/main/Task-03-Customer-Churn-Prediction/README.md#-business-insights"><img src="https://img.shields.io/badge/💡_Insights-f39c12?style=for-the-badge" alt="💡 Insights" /></a>
+  <a href="https://github.com/sabakhalil806-collab/Sqrock-Internship-Tasks/blob/main/Task-03-Customer-Churn-Prediction/README.md#%EF%B8%8F-gallery"><img src="https://img.shields.io/badge/🖼️_Gallery-e91e63?style=for-the-badge" alt="🖼️ Gallery" /></a>
+  <a href="https://github.com/sabakhalil806-collab/Sqrock-Internship-Tasks/blob/main/Task-03-Customer-Churn-Prediction/README.md#-run-it"><img src="https://img.shields.io/badge/🚀_Run_It-27ae60?style=for-the-badge" alt="🚀 Run It" /></a>
+  <a href="https://github.com/sabakhalil806-collab/Sqrock-Internship-Tasks/blob/main/Task-03-Customer-Churn-Prediction/README.md#-tech-stack"><img src="https://img.shields.io/badge/🧰_Tech_Stack-34495e?style=for-the-badge" alt="🧰 Tech Stack" /></a>
+</p>
 
 </div>
 
