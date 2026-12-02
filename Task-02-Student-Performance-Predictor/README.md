@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="screenshots/banner.svg" alt="Student Performance Predictor" width="100%">
+<img src="screenshots/banner.png" alt="Student Performance Predictor" width="100%">
 
 <br>
 
