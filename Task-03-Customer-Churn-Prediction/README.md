@@ -45,9 +45,7 @@ This project builds a **machine learning system** that predicts whether a teleco
 ## 📦 Dataset
 
 📁 **Telco Customer Churn** (IBM sample data) · 7,043 customers · 21 columns
-<p align="center">
-  <a href="https://www.kaggle.com/datasets/blastchar/telco-customer-churn"><img src="https://img.shields.io/badge/Download_from_Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Download from Kaggle" /></a>
-</p>
+🔗 [Download from Kaggle](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
 
 ---
 
@@ -242,9 +240,10 @@ jupyter notebook customer-churn-prediction.ipynb
 
 ---
 
-<p align="center">
-  <a href="https://github.com/sabakhalil806-collab/Sqrock-Internship-Tasks/blob/main/README.md"><img src="https://img.shields.io/badge/⬅️_Back_to_All_Internship_Tasks-8e44ad?style=for-the-badge" alt="Back to all internship tasks" /></a>
-</p>
+<div align="center">
 
+⬅️ [Back to all internship tasks](../README.md)
+
+⭐ If you found this useful, give the repo a star! ⭐
 
 </div>
