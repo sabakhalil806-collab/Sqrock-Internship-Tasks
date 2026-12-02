@@ -240,10 +240,9 @@ jupyter notebook customer-churn-prediction.ipynb
 
 ---
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/sabakhalil806-collab/Sqrock-Internship-Tasks/blob/main/README.md"><img src="https://img.shields.io/badge/⬅️_Back_to_All_Internship_Tasks-8e44ad?style=for-the-badge" alt="Back to all internship tasks" /></a>
+</p>
 
-⬅️ [Back to all internship tasks](../README.md)
-
-⭐ If you found this useful, give the repo a star! ⭐
 
 </div>
