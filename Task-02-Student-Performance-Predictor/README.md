@@ -1,21 +1,25 @@
 <div align="center">
 
-<img src="screenshots/banner.png" alt="Student Performance Predictor" width="100%">
+<img src="screenshots/banner.png" alt="Student Performance Predictor" width="700">
 
-<br>
+<br><br><br>
 
 ![Python](https://img.shields.io/badge/Python-3.11-344638?style=for-the-badge&logo=python&logoColor=white&labelColor=849B7B)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-344638?style=for-the-badge&logo=scikitlearn&logoColor=white&labelColor=849B7B)
 ![Streamlit](https://img.shields.io/badge/Streamlit-App-344638?style=for-the-badge&logo=streamlit&logoColor=white&labelColor=849B7B)
 ![Pandas](https://img.shields.io/badge/Pandas-Data-344638?style=for-the-badge&logo=pandas&logoColor=white&labelColor=849B7B)
 
+<br>
+
 **🎓 Predict a student's final marks and flag who may need extra support 🌱**
 
-[✨ Features](#-features) •
-[📊 Dataset](#-dataset) •
-[🏆 Results](#-results) •
-[🚀 Quick Start](#-quick-start) •
-[👩‍💻 Author](#-author)
+<br>
+
+[![Features](https://img.shields.io/badge/Features-849B7B?style=flat-square)](#-features)
+[![Dataset](https://img.shields.io/badge/Dataset-849B7B?style=flat-square)](#-dataset)
+[![Results](https://img.shields.io/badge/Results-849B7B?style=flat-square)](#-results)
+[![Quick Start](https://img.shields.io/badge/Quick_Start-849B7B?style=flat-square)](#-quick-start)
+[![Author](https://img.shields.io/badge/Author-344638?style=flat-square)](#-author)
 
 </div>
 
@@ -147,6 +151,5 @@ python student_performance_predictor.py
 
 [![GitHub](https://img.shields.io/badge/GitHub-sabakhalil806--collab-344638?style=for-the-badge&logo=github&logoColor=white&labelColor=849B7B)](https://github.com/sabakhalil806-collab)
 
-⭐ If you like this project, give it a star! ⭐
 
 </div>
