@@ -45,7 +45,9 @@ This project builds a **machine learning system** that predicts whether a teleco
 ## 📦 Dataset
 
 📁 **Telco Customer Churn** (IBM sample data) · 7,043 customers · 21 columns
-🔗 [Download from Kaggle](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
+<p align="center">
+  <a href="https://www.kaggle.com/datasets/blastchar/telco-customer-churn"><img src="https://img.shields.io/badge/Download_from_Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Download from Kaggle" /></a>
+</p>
 
 ---
 
