@@ -1,0 +1,21 @@
+# Core scientific / notebook stack
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+joblib
+nltk
+ipywidgets
+ipython
+jupyter
+
+# Resume document parsing
+pypdf
+PyPDF2
+pdfminer.six
+python-docx
+
+# Optional advanced models (notebook includes fallbacks when unavailable)
+sentence-transformers
+lightgbm
