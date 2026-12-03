@@ -1,0 +1,11 @@
+Rank,Candidate,Category,Detected role,Relevance (%),Hybrid (z),Semantic (%),Lexical (%),Skills (%),Must-have hit,Below stated minimum,Status,Matched must-have,Missing must-have
+1,Candidate 18448085,AUTOMOBILE,ENGINEERING,21.6,0.836,45.3,32.4,73.5,9/11,no,Review first,"data science, python, sql, statistics, pandas, numpy, scikit-learn, data analysis, tableau","machine learning, tensorflow"
+2,Candidate 12011623,ENGINEERING,AGRICULTURE,20.4,0.785,49.2,22.3,47.9,7/11,no,Review first,"python, sql, machine learning, statistics, pandas, data analysis, tableau","data science, numpy, scikit-learn, tensorflow"
+3,Candidate 62994611,AGRICULTURE,CONSULTANT,15.0,0.524,38.6,26.3,50.7,6/11,no,Review first,"python, sql, pandas, scikit-learn, tensorflow, tableau","data science, machine learning, statistics, numpy, data analysis"
+4,Candidate 51639418,INFORMATION-TECHNOLOGY,INFORMATION-TECHNOLOGY,13.4,0.437,45.4,4.2,6.0,1/11,no,Review first,sql,"data science, python, machine learning, statistics, pandas, numpy, scikit-learn, tensorflow, data analysis, tableau"
+5,Candidate 22946204,AUTOMOBILE,ENGINEERING,12.8,0.395,38.2,12.8,30.7,5/11,no,Review first,"python, sql, machine learning, statistics, data analysis","data science, pandas, numpy, scikit-learn, tensorflow, tableau"
+6,Candidate 15581242,SALES,ARTS,12.7,0.39,45.0,1.5,0.0,0/11,no,Review first,,"data science, python, sql, machine learning, statistics, pandas, numpy, scikit-learn, tensorflow, data analysis, tableau"
+7,Candidate 39441617,CONSULTANT,INFORMATION-TECHNOLOGY,12.2,0.359,39.7,5.3,18.0,3/11,no,Review first,"python, sql, statistics","data science, machine learning, pandas, numpy, scikit-learn, tensorflow, data analysis, tableau"
+8,Candidate 24643412,CONSULTANT,INFORMATION-TECHNOLOGY,11.8,0.333,41.5,7.0,5.8,1/11,no,Review first,sql,"data science, python, machine learning, statistics, pandas, numpy, scikit-learn, tensorflow, data analysis, tableau"
+9,Candidate 32042584,BUSINESS-DEVELOPMENT,DIGITAL-MEDIA,11.8,0.332,38.8,6.4,17.6,3/11,no,Review first,"data science, sql, statistics","python, machine learning, pandas, numpy, scikit-learn, tensorflow, data analysis, tableau"
+10,Candidate 26456899,ENGINEERING,ENGINEERING,11.5,0.31,40.6,6.8,6.0,1/11,no,Review first,sql,"data science, python, machine learning, statistics, pandas, numpy, scikit-learn, tensorflow, data analysis, tableau"

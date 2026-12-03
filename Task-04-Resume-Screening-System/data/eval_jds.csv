@@ -1,0 +1,396 @@
+jd_id,title,group,text
+0,"Infrastructure - Software Engineer, CSS - Seattle",TECH,"Who We Are
+
+At City Storage Systems, we're building Infrastructure for Better Food. We help restaurateurs around the world succeed in online food delivery. Our goal is to make food more affordable, higher quality and convenient for everyone. We're changing the game for restaurateurs, whether they’re entrepreneurs opening their first restaurant all the way through to your favorite global quick-service restaurant chains.
+
+What You’ll Do
+
+Maintain and operate a global infrastructure network platform that powers all CSS software systems. Implement enhancements to existing systems. Maintain and operate the Istio service mesh of all CSS microservices across tens of Kubernetes clusters in multiple cloud providers. Operate and develop various egress and ingress solutions for CSS services. Design fault-tolerant architectural systems that scale proportionally with business growth and can stand the test of time. Write, debug, maintain, and test code in a high-velocity agile environment. Work alongside other engineers and stakeholders to improve overall systems, availability, and SLO. 
+
+What We’re Looking For
+
+5+ years of infrastructure software engineering experience, specializing in Kubernetes, Istio, Security, and Network, and public cloud providers like Azure, GCP, and AWS. Highly technical, able to participate in technical design. Experience on core infrastructure, or platform engineering teams. Subject matter expert in an infrastructure domain. Bachelor's degree in Computer Science, Engineering, or related field, or equivalent training, fellowship, or work experience. Expertise in distributed systems, and experience designing large-scale distributed systems that are scalable, reliable, and with high performance. Experience in Golang development. 
+
+Why join us 
+
+Growing market: You’ll be focused on an $80 billion market that’s projected to reach at least $500 billion by 2030 in the US alone. Changing the restaurant industry: You’ll be part of a team that helps restaurants succeed in online food delivery. Collaborative environment: You will receive support and guidance from experienced colleagues and managers, helping you to learn, grow and achieve your goals, and you’ll work closely with other teams to ensure our customer’s success. 
+
+What Else You Need To Know
+
+This role is based in our Seattle office location. We believe that people do their best work when they are together. As a company, we’re in the marketplace of ideas and innovation. When you’re constantly innovating, changing how an industry works, inventing new products and processes - and we are doing all these things - we believe we’re better as a team in-person. That’s why all of our teams (except for our field-based roles) are now working from one of our office locations 5 days a week. Looking forward to sharing more about a Career of Substance at City Storage Systems.
+
+Ready to join us as we serve those who serve others? 
+
+For more information about our privacy policy, please view this link here: css-careers.com/privacy
+
+"
+1,Senior Principal Data Scientist,TECH,"At Northrop Grumman, our employees have incredible opportunities to work on revolutionary systems that impact people's lives around the world today, and for generations to come. Our pioneering and inventive spirit has enabled us to be at the forefront of many technological advancements in our nation's history - from the first flight across the Atlantic Ocean, to stealth bombers, to landing on the moon. We look for people who have bold new ideas, courage and a pioneering spirit to join forces to invent the future, and have fun along the way. Our culture thrives on intellectual curiosity, cognitive diversity and bringing your whole self to work - and we have an insatiable drive to do what others think is impossible. Our employees are not only part of history, they're making history.
+
+Senior Principal Data Scientist
+
+Northrop Grumman Defense Sector is seeking a Senior Principal Data Scientist to join its team of qualified, and diverse professionals.This position will be located in Huntsville, AL. As a member of the Data Analysis Team, you will play a crucial role in supporting Northrop Grumman's current contracts by analyzing data for network, warning, and data collection equipment used in both deployed locations around the world and test events. Your knowledge of probability and statistics will enable you to solve problems and create analytical reports that will be presented to the customer. You will also be responsible for developing the scripts necessary to parse network data and equipment logs, verify equipment performance, work collaboratively with other teams to resolve performance issues, and generate expected data outputs for post-test and event analyses. Your contributions will be essential in ensuring that Northrop Grumman meets its contractual obligations.
+
+Key Responsibilities
+
+Participate in the planning, design, development and implementation of solutions to address ongoing business performance opportunities and performance improvement.Work in a fast-paced, Agile/Scrum based environment.Implement process changes to improve business outcomes.Develop impactful predictive modelling, Monte Carlo simulations and advanced analyticsSupport cross-team development efforts for multiple projects, including data cleanup, ingestion, and linkage with other data sets.Develop data architectures and data management solutions.Document design, deployment and operating procedures for each work product.Present data in a meaningful way to executive management.Other duties as assigned.
+
+Basic Qualifications:
+
+Bachelor's degree in Science with 9 years of experience or Master's Degree and 7 years of experience or PhD with 4 years of experienceHigh interest in problem solving and analyses using dataExperience with programming and development language syntaxBasic knowledge of probability and statisticsExperience creating and presenting analysis resultsActive DoD Secret Security Clearance Secret
+
+Preferred Qualifications
+
+Experience developing scripts in PythonExperience working with SQL and databasesExperience with Cisco network performance analysisExperience with Power BI and Tableau
+
+Salary Range: $139,700 - $209,500
+
+The above salary range represents a general guideline; however, Northrop Grumman considers a number of factors when determining base salary offers such as the scope and responsibilities of the position and the candidate's experience, education, skills and current market conditions.
+
+Employees may be eligible for a discretionary bonus in addition to base pay. Annual bonuses are designed to reward individual contributions as well as allow employees to share in company results. Employees in Vice President or Director positions may be eligible for Long Term Incentives. In addition, Northrop Grumman provides a variety of benefits including health insurance coverage, life and disability insurance, savings plan, Company paid holidays and paid time off (PTO) for vacation and/or personal business.
+
+The application period for the job is estimated to be 20 days from the job posting date. However, this timeline may be shortened or extended depending on business needs and the availability of qualified candidates.
+
+Northrop Grumman is committed to hiring and retaining a diverse workforce. We are proud to be an Equal Opportunity/Affirmative Action Employer, making decisions without regard to race, color, religion, creed, sex, sexual orientation, gender identity, marital status, national origin, age, veteran status, disability, or any other protected class. For our complete EEO/AA and Pay Transparency statement, please visit http://www.northropgrumman.com/EEO . U.S. Citizenship is required for all positions with a government clearance and certain other restricted positions."
+2,Network Engineer (GCP),TECH,"GreetingsWho are we?For the past 20 years, we have powered many Digital Experiences for the Fortune 500. Since 1999, we have grown from a few people to more than 6000 team members across the globe that are engaged in various Digital Modernization. For a brief 1 minute video about us, you can check https://youtu.be/uJWBWQZEA6o.
+Job Title: Cloud Networking EngineerLocation : Mountain View, CA / Remote (PST Time Zone)
+Position Overview:We are seeking a skilled Cloud Networking Engineer proficient in Google Cloud Platform (GCP) to join our team. The ideal candidate will have a strong background in networking concepts with expertise in managing Virtual Private Clouds (VPCs), configuring Firewalls, establishing Interconnects, and defining Subnets within the GCP environment.
+Responsibilities:Design, implement, and manage Virtual Private Cloud (VPC) networks to ensure optimal performance, security, and scalability.Configure and maintain firewall rules and security policies to protect cloud resources and prevent unauthorized access.Establish and manage Interconnects between on-premises infrastructure and Google Cloud Platform, ensuring seamless connectivity and low latency.Define and manage Subnets within VPC networks to efficiently allocate IP addresses and organize resources.Collaborate with cross-functional teams to understand networking requirements and develop solutions that align with business goals.Troubleshoot network issues, perform root cause analysis, and implement corrective actions to ensure high availability and reliability.Stay updated on industry best practices, emerging technologies, and GCP networking services to continuously optimize cloud infrastructure.
+Requirements:Bachelor's degree in Computer Science, Information Technology, or related field.Proven experience in designing, implementing, and managing networking solutions on Google Cloud Platform.In-depth knowledge of VPC, Firewall rules, Interconnect, and Subnet configuration in GCP.Hands-on experience with network protocols, routing, and switching technologies.Proficiency in scripting and automation using languages such as Python, Bash, or PowerShell.Strong analytical and problem-solving skills with the ability to troubleshoot complex network issues.Excellent communication skills with the ability to collaborate effectively with team members and stakeholders.Google Cloud Platform certification(s) (e.g., Google Cloud Certified - Professional Cloud Network Engineer) is a plus."
+3,Electrical Engineer,TECH,"What You’ve Accomplished You have completed a BS in Electrical Engineering and have at least 2 years of engineering work experience. You may have also obtained an advanced degree in similar fields. You are ready to join Framatome and help deliver clean, safe energy and advance nuclear technology.   Who You Are Your actions, behaviors, and decisions are made in a manner consistent with our Core Values: https://www.framatome.com/en/jobseekers/our-values/ You may have also acquired the following skills: Good communication skills including the ability to comprehend and convey detailed technical data.Ability to develop and maintain good interpersonal working relationships.Familiarity with electrical standards.Strong problem identification and problem resolution skills.Familiarity with maintenance or project engineering in an industrial/commercial facility.Strong problem identification and resolution skills.Proficiency with PC-based applications such as MS Office.Familiar with AutoCAD P&ID and/or Electrical.Familiarity with nuclear fuel fabrication processes.  Your Opportunity This full-time role is about making an impact on people’s lives and the future of clean energy. You will leverage your skills and experience to be part of an innovative team and make a difference for our customers. As an Electrical Engineer in Richland, WA, you will be part of the proven team in the Fuel Business Unit. You’ll join a team of diverse engineers to help deliver innovative solutions and value-added technologies to support the operation of the commercial nuclear fleet and prepare for the next generation of nuclear power plants. This position requires occasional travel. Together we will enable clean, safe, and economical low-carbon energy to meet the global ambition for a better tomorrow.  Who We Are Framatome is an international leader in nuclear energy recognized for its innovative solutions and value-added technologies for the global nuclear fleet. More than 2,000 dedicated U.S. Framatome employees work every day to supply ever cleaner, safer, and more economical low-carbon energy for our communities and world. As well as supporting new nuclear builds, advancing new technology and advancing nuclear energy in the U.S. and abroad. Like you, we want a brighter future.  See how the Fuel Unit contributes to this future: https://www.framatome.com/en/expertise/design-and-fuel-manufacturing/ Framatome’s Richland, WA facility is a licensed nuclear fuel manufacturing site and complies with US Nuclear Regulatory Commission (NRC) and US Department of Energy (DOE) regulations. This position is safety-sensitive and pre-employment drug/alcohol screening is required.  Discover Richland: https://discoverrichland.com/advantages/ Your Total Rewards Package The range of base salary for the position is between $81,000 - $105,000, and may also include annual incentives, performance bonuses and benefits. Please note that the base salary range is a guideline, and individual total compensation will vary based on factors such as qualifications, skill level, competencies, and work location.  Framatome offers a broad employee benefits portfolio as a key component of your total rewards, which includes: Multiple medical plans; dental and vision plans; Life and Accidental Death and Dismemberment; long- and short-term disability; optional plans including dependent life, accident, critical illness and hospital indemnity insurance; retirement savings plans (401k) with employer match; paid time off including up to 3 weeks of vacation, 8 days of sick leave, and 13 paid holidays; education reimbursement; adoption assistance; employee assistance programs; opportunities for professional development.  Positions within Framatome may require access to proprietary information that is subject to U.S. export control regulations. As such, the Company must ensure that any hires for these job openings fully comply with all US regulations. Foreign national applicants that are citizens or residents of countries not included on the Department of Energy’s Generally Authorized Destinations list may not be eligible for immediate need positions. See list here: https://www.ecfr.gov/current/title-10/chapter-III/part-810/appendix-Appendix%20A%20to%20Part%20810 Framatome is an Equal Opportunity/Affirmative Action employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability or protected veteran status."
+4,Accountant,FINANCE,"AccountantNYC area, NY – OnsiteJob Type: Full-time
+JOB SUMMARY: We're on the lookout for an experienced and dynamic individual to join our accounting firm, someone who can deliver exceptional client consulting and accounting services. As a key member of our team, you'll take charge of leading and expanding our client accounting services practice, guaranteeing top-notch client service, and spearheading business development efforts.
+RESPONSIBILITIES:Lead and manage the client accounting services team, providing guidance, training, and support to ensure high-performance standards.Oversee the delivery of accurate and timely accounting services to clients, including bookkeeping, payroll, and financial statement preparation.Develop and implement best practices, processes, and workflows to optimize the efficiency and effectiveness of client accounting services.Collaborate with clients to understand their unique accounting needs and provide strategic financial guidance.Drive business development efforts, including identifying new client opportunities, preparing proposals, and fostering client relationships.Stay informed about industry trends, accounting standards, and regulatory changes to ensure compliance and high-quality service delivery.Work closely with firm leadership to align client accounting services with overall business objectives.
+QUALIFICATIONS:Bachelor's degree in Accounting or related field; CPA certification preferred.Proven experience in a leadership role within client accounting services or a similar function.Strong understanding of accounting principles, financial reporting, and tax compliance.Excellent communication and interpersonal skills, with the ability to build and maintain client relationships.Demonstrated ability to lead and motivate a team to achieve goals and deliver exceptional client service.Business development experience, including a track record of successfully acquiring new clients.Knowledge of accounting software and technology tools.
+BENEFITS:Competitive salaryComprehensive health and retirement benefitsProfessional development opportunitiesCollaborative and inclusive work environment
+req24-00204"
+5,Senior Financial Analyst,FINANCE,"Job Title
+
+Senior Financial Analyst
+
+Job Description Summary
+
+The Capital Market Senior Financial Analyst is an experienced commercial real estate analyst leading the execution of Capital Markets Team requests by providing on-time, high-quality analyses. Senior Analysts will primarily perform the more complex financial analysis activities of pricing and Excel valuation model creation, Argus Enterprise model creation and auditing, lease abstraction, due diligence collection and review, and will be responsible for translating analysis findings into high-level summaries for our Capital Market brokers.
+
+The ideal candidate will be officing with the team in Austin, Texas
+
+Job Description
+
+Essential Duties
+
+ Lead the execution of complex Broker financial analysis/modeling requests, as well as production of Broker Price Opinion and proposal which may include serving as a project manager on larger, portfolio transactions Oversee work product from financial models generated by the analyst pool for accuracy and make changes for the team as needed Lead and coordinate all back of the house production of proposals, presentations offering memorandums and detailed strategic research Prepare pro forma statements, discounted cash flow analyses, and Excel-based financial models with consideration of market conditions (both current and historical) Conduct audits of existing financial models for accuracy of model inputs and validity of assumptions Conduct market research to analyze property and market conditions; synthesize findings in a clear, concise manner Communicate with Brokers and Broker teams to confirm request scope and review analysis findings; demonstrate ability to communicate findings in a clear, compelling manner, answer clarifying questions, and make timely, accurate revisions Identify and communicate any missing information or unclear requests to ensure accurate analyses Develop high-level analysis summaries by identifying transaction considerations (strengths/weaknesses), trends, outliers, and logical inconsistencies Performs quality control reviews, ensuring work product is thorough, complete, and meets scope of work requirements Track and develop working knowledge of real estate fundamentals and industry trends Performs other related duties as required or requested Attend strategy meeting with fee-earner(s) to discuss required analysis for pitch/proposal and corresponding assumptions and scenarios Provide analysis to Marketing, Service Delivery Coordinator and/or fee-earner for inclusion in pitch and/or proposal Work with graphic designers on related visuals for analysis
+
+Other Requirements & Administrative Duties
+
+ Bachelor’s Degree (Business, Finance, Accounting, Real Estate, etc.) preferred Combination of education without a degree and corporate work experience may be considered 2-5 years of financial analysis and modeling experience; Capital Market experience a plus. Experience with Argus Enterprise and other discounted cash flow tools preferred Highly proficient in Microsoft Office Suite, especially in Microsoft Excel Passion for client delivery, with strong emphasis on producing high-quality work, meeting deadlines, and motivated to exceed expectations Exhibits critical thinking and strong analytical skills with high attention to detail and accuracy Demonstrates strong time management and organization skills, Takes charge and is proactive in all aspects of role Growth oriented mindset, desire to learn more and shares knowledge to help the team succeed in growing revenue Ability to balance and prioritize multiple priorities in a high-volume, fast-paced environment, navigating challenges with a positive and solution-oriented mindset
+
+Cushman & Wakefield provides equal employment opportunity. Discrimination of any type will not be tolerated. Cushman & Wakefield is an Equal Opportunity / Affirmative Action employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability, protected veteran status or any other characteristic protected by state, federal, or local law.
+
+In compliance with the Americans with Disabilities Act Amendments Act (ADAAA), if you have a disability and would like to request an accommodation in order to apply for a position at Cushman & Wakefield, please call the ADA line at 1-888-365-5406 or email HRServices@cushwake.com. Please refer to the job title and job location when you contact us."
+6,Relationship Banker,FINANCE,"Job Description:
+
+At Bank of America, we are guided by a common purpose to help make financial lives better through the power of every connection. Responsible Growth is how we run our company and how we deliver for our clients, teammates, communities and shareholders every day.
+
+One of the keys to driving Responsible Growth is being a great place to work for our teammates around the world. We’re devoted to being a diverse and inclusive workplace for everyone. We hire individuals with a broad range of backgrounds and experiences and invest heavily in our teammates and their families by offering competitive benefits to support their physical, emotional, and financial well-being.
+
+Bank of America believes both in the importance of working together and offering flexibility to our employees. We use a multi-faceted approach for flexibility, depending on the various roles in our organization.
+
+Working at Bank of America will give you a great career with opportunities to learn, grow and make an impact, along with the power to make a difference. Join us!
+
+Job Description:
+
+This job is responsible for engaging clients in the lobby to educate and assist with conducting transactions through self-service resources, such as mobile banking, online banking, or ATM. Key responsibilities include accurately and efficiently processing cash transactions for clients as needed. Job expectations include having deep conversations with clients to gain in-depth knowledge of the financial and life priorities and connecting clients to solutions that meet the financial goals.
+
+Responsibilities:
+
+ Executes the bank's risk culture and strives for operational excellence Builds relationships with clients to meet financial needs Follows established processes and guidelines in daily activities to do what is right for clients and the bank, adhering to all applicable laws and regulations Grows business knowledge and network by partnering with experts in small business, lending, and investments Manages financial center traffic, appointments, and outbound calls effectively Drives the client experience Manages cash responsibilities
+
+Required Qualifications:
+
+Is an enthusiastic, highly motivated self-starter with a strong work ethic and intense focus on results, acting in the best interest of the clientCollaborates effectively to get things done, building, and nurturing strong relationshipsDisplays passion, commitment and drive to deliver an experience that improves our clients' financial livesIs confident in identifying solutions for new and existing clients based on their needsCommunicates effectively and confidently and is comfortable engaging all clientsHas the ability to learn and adapt to new information and technology platformsIs confident in educating clients on how to conduct simple banking transactions through self-service technologies (for example, ATM, online banking, mobile banking)Applies strong critical thinking and problem-solving skills to meet clients' needsWill follow established processes and guidelines in daily activities to do what is right for clients and the bank, adhering to all applicable laws and regulationsEfficiently manages time and capacityFocuses on results, while acting in the best interest of the clientCan be flexible to work weekends and/or extended hours as needed
+
+Desired Qualifications:
+
+Experience in financial services and knowledge of financial services industry, products, and solutionsOne year of demonstrated successful sales experience in a salary plus incentive environment with individual sales goalsSix months of cash handling experienceBachelor's degree or business relevant associate degree such as business management, business administration, or finance 
+
+Skills:
+
+ Adaptability Business Acumen Customer and Client Focus Oral Communications Problem Solving Account Management Client Experience Branding Client Management Client Solutions Advisory Relationship Building Business Development Pipeline Management Prospecting Referral Identification Referral Management
+
+Shift:
+
+1st shift (United States of America)
+
+Hours Per Week: 
+
+40"
+7,Human Resources Information System Analyst,HR,"We are seeking a Principal HRIS Analyst to directly impact a mission-driven, energetic workforce who are changing the way people use energy. As the Principal HRIS Analyst, you will play a key role by supporting and enhancing the organization’s HR systems, data integrity, and analytics needs through administration and enhancement of the HCM and related solutions. You will be responsible for delivering critical support to the HRIS function and will have the opportunity to work on a variety of People Team programs and projects. You will drive change by assessing and anticipating system-related needs. And you will develop and implement integrated system solutions to meet business needs.
+Key Responsibilities: Relationships - Create partnerships across HR, IT, Payroll, and other functions to support and deliver first-class technology and data solutions to the organization.Training and Support - Provide functional and technical support, including answering user questions and researching and resolving complex issues. Create and maintain system support resources (job aids, tutorial videos, etc.) for all stakeholders.Optimization - Anticipate, identify, and recommend solutions to HR business problems. Collaborate with the HRIS Manager and stakeholders to influence and support the HR technology roadmap.Project Management - Manage small to medium scale projects, including coordinating resources, requirements gathering, business process review, testing (scenario development through UAT), and development of documentation and communication materials.Data Integrity - Accurately process data imports and corrections. Recommend, implement, and document internal processes and audit procedures to ensure data integrity.Feature Releases - Manage Workday releases by evaluating and testing feature changes and recommending process or system optimizations to stakeholders in alignment with business goals.Reporting - Partner with stakeholders to identify and create reporting solutions that support data and analytic needs. Develop, test, and train end-users on reporting capabilities.Knowledge - Stay abreast of system trends and best practices. Leverage Workday Community and participate in brainstorms, User Groups, forums, etc.
+Qualifications: 6+ years of professional experience with HCM web-based applications4+ years of experience with Workday HCM is required, including experience with Compensation, Benefits, or RecruitingBachelor’s degree in related field is preferredExperience working with functional HR teams in the development and implementation of technical solutions that improve the user experience, drive efficiencies, and improve performanceProven background in problem solving and partnership in a global environmentPassion for working with people and systems, and a strong interest in helping customers succeedExceptional attention to detail and strong written and verbal communication skillsComfort with ambiguity and proven track record managing multiple, competing priorities simultaneouslyDesire to learn and take on new challengesAdvanced excel skills required, PowerBI experience preferred"
+8,Recruiter / Account Executive - REMOTE,HR,"Employer Industry: Recruitment Firm
+
+Why Consider This Job Opportunity
+
+ Uncapped commissions Opportunity for growth within the organization Utilize a database of over 3 Million Resumes and cutting-edge technology Work with an experienced team Established since 2003
+
+What To Expect (Job Responsibilities)
+
+ Maintain and develop a pipeline of eligible candidates for future open positions Conduct interviews via phone or in-person Qualify or reject candidates based on interview feedback and resume reviews Serve as the contact person for questions from candidates Meet weekly quotas related to calls and emails
+
+What Is Required (Qualifications)
+
+ Bachelor's degree Effective communication skills Strong organizational and interpersonal skills Experience working with Microsoft Office suite High-energy and passion Client Development Skills
+
+How To Stand Out (Preferred Qualifications)
+
+ 0-2 years of experience in recruitment or client account management
+
+#Recruitment #ClientManagement #CareerGrowth #UncappedCommissions #ExperiencedTeam
+
+At Talentify, we prioritize candidate privacy and champion equal-opportunity employment. Central to our mission is our partnership with companies that share this commitment. We aim to foster a fair, transparent, and secure hiring environment for all. If you encounter any employer not adhering to these principles, please bring it to our attention immediately. Talentify is not the EOR (Employer of Record) for this position. Our role in this specific opportunity is to connect outstanding candidates with a top-tier employer.
+
+Talentify helps candidates around the world to discover and stay focused on the jobs they want until they can complete a full application in the hiring company career page/ATS."
+9,Account Executive - Surety,SALES_BD,"The primary focus of the Client Administrator Surety is to provide technical support to Client Executives and to clients in maintaining Business Insurance insurance policies in accordance with the objectives and procedures outlined by the Director, Client Services.Essential Duties & Responsibilities· Process paperwork for new and renewal business to include:· Expiration Lists· Applications· Binders· Riders and Consents of Surety· Indemnity Agreements· Preparation of surety bonds (bid, performance, payment, and various Business Insurance bonds)· Invoices· Letters of Bondability· Perform account and premium reconciliation.· Coordinates underwriting requests with insurance company and client· Assists in obtaining bond approvals and authorizations from insurance carrier· Maintain client files.· Image files into electronic file keeping system.· Document files with action items and their completed status.· Participate in Errors & Omission audits· Reviews client accounting history, responds to accounting inquiries, corrects discrepancies, and contacts client on receivable collections;· Provides technical guidance to staff assisting with client needs or procedural issues;· Notifies brokers of pertinent information related to client retention;· Supports producer in developing new surety business for clients and prospects· Establish and maintain positive and effective working relations with other Associates and clients.
+ Education and/or Experience· A bachelor’s degree is required, or a minimum of 2 – 5 years industry experience showing increasing responsibility directly related to the performance of the above duties· A good understanding of insurance terminology, the general functions of an insurance broker, and the various lines of Business Insurance insurance.· Demonstrated ability to successfully perform the duties of an Insurance Associate if currently employed at MMA.· Possess and maintain a valid unrestricted California Fire & Casualty Solicitors License.· Willingness to pursue advanced insurance designations and continuing education.· Willingness to obtain Notary Public Designation· Proficiency with MS Office software (i.e., Word, Excel and Outlook).· Excellent verbal and written communication skills· Possess advanced analytical, planning, organizational, and prioritization skills· Provide good customer service, including telephone and listening skills· Good ability and motivation to work independently, and also within a team environment"
+10,Business Development Representative,SALES_BD,"Company Overview
+
+POOLCORP is the leading business-to-business wholesale distributor of swimming pool and landscape supplies, equipment, and related outdoor living products. Through our subsidiaries, SCP Distributors LLC, Superior Pool Products LLC, and Horizon Distributors Inc., we operate in more than 390 Sales Centers worldwide, with nearly 5,000 employees proudly serving the needs of customers. Each Sales Center operates as its own business; driving an extraordinary culture that involves a high work ethic, an entrepreneurial spirit, and a community presence all within a family-oriented work atmosphere.
+
+Why POOLCORP? 
+
+Because it’s a place where you can grow! At POOLCORP you’ll find plenty of excellent career advancement and training opportunities to support your career growth. Our safe and stable work environment is further enhanced by our generous compensation and benefits package. And, the job prospects are endless as we offer a wide range of full time, part time and seasonal positions.
+
+At POOLCORP, we strive to employ only the very best. So, end your job search here – at POOLCORP – Where Outdoor Living Comes to Life!
+
+Location: SCP Distributors, 7193 Greenlee Road
+
+Caledonia, Illinois - 61011
+
+Looking to work for the best in the industry?
+
+Look no further than POOLCORP, the world's leading distributor of outdoor living products. With over 420 Sales Centers in 13 countries and a team with more than 6,000 dedicated employees, we are committed to meeting the needs of our customers with pride and professionalism. Our network includes SCP Distributors, SCP Distributors International, Superior Pool Products, National Pool Tile, Pinch A Penny, and Horizon Distributors.
+
+Why join POOLCORP?
+
+We offer a wealth of opportunities for career growth and advancement, with comprehensive training programs to support your success. As a company, we value integrity, trust, diversity, and innovation, and we strive to foster a family-oriented, hometown culture that is supported by our strong, stable, and growing business. Join us today and experience the best of both worlds!
+
+So, end your job search here – at POOLCORP – Where Outdoor Living Comes to Life!
+
+You want Benefits? You’ve got it! Our generous benefits package includes:
+
+Medical, Dental, Vision, and Prescription Drug coverage with Flexible Spending Accounts and Wellness Programs401 (k) with generous company match13 days of paid time off (PTO) & 8 Paid Holidays (NOTE: PTO increases with tenure!)100% employer paid Life Insurance and Long-Term Disability InsurancePaid Parental LeaveFully Funded Tuition Education ProgramsBonus Programs that include Employee Recognition and Referrals, Summer Madness, and Annual PerformanceEmployee Stock Purchase PlanEmployee Discounts and much more!
+
+What to Expect?
+
+The Business Development Representative identifies and negotiates strategic relationships with current customers and develops new business relationships.
+
+On a Daily Basis Our Business Development Representative
+
+Prospects for potential new clients within our target market: Pool & Spa Retailers, Pool Builders, Pool & Spa Maintenance firms.Cold Calls on, and markets to, prospective clients.Follows up and qualifies sales leads.Makes professional presentations on products and programs.Develops and maintains relationships with key customer personnel.Identifies client needs.Provides quotes and product data as needed by customers.Closes sales and follows through to assure appropriate delivery.Supports Operations and A/R efforts.Works with Sales Center, Regional and Divisional managers to grow the business.Completes internal reports and paperwork in a timely fashion.
+
+What You Will Need
+
+A minimum of 2 years of experience in professional-level business-to-business sales.A proven track record of successful sales in a wholesale environment.Ability to cold call on prospective clients.A strong knowledge of one or more of the following product lines: pool related equipment, plumbing supplies, tile, decking, exterior lighting, patio furniture, construction materials, building supplies, chemicals, landscaping / irrigation supplies, HVAC supplies or similar tangible goods. Holds a valid driver’s license, a “satisfactory” driving record (no more than 2 violations within 3 years) and is willing to travel within a designated area.Occasionally lift and move up to 75 pounds.Strong computer skills including knowledge of MS Office WORD and EXCEL.Knowledge of AMP or similar customer management system preferred.Knowledge of Prelude or similar inventory control software helpful.To be 18 years of age or older to apply.
+
+Bilingual, Military, Military Spouses and Veteran applicants are strongly encouraged to apply! Currently, POOLCORP has over one hundred and twenty military personnel serving on our team. We understand the uniqueness of hiring military personnel and veterans and will support him/her in the time of duty or with the transition into new civilian professions.
+
+All offers to external candidates for employment are contingent upon the successful completion of pre-employment drug testing and background verifications before employment is finalized. This position is considered “safety-sensitive” and includes tasks or duties which could affect the safety and health of the employee performing the tasks or others.
+
+POOLCORP, including all its subsidiaries, is a drug-free company and Equal Opportunity Employer – By Choice. The Company understands, respects, and values diversity – unique styles, experiences, identities, ideas, and opinions – while striving to be inclusive of all people. This commitment is critical to our success as a global company as we seek to recruit, develop, and retain the most talented people from a diverse candidate pool. Hiring and promotional decisions are based solely on the qualifications required for the job to be filled.
+
+To apply, email steven.blake@poolcorp.com 
+
+#MW1"
+11,Social Media Specialist,MARKETING_CREATIVE,"Position Description
+
+Position Summary
+
+Manage Pendleton’s social media presence across all channels including curating and creating content, community management, analytics, and utilizing best practices.
+
+Assist with Pendleton’s influencer program including fulfilling orders for placements, assembling quarterly mailers.
+
+Assist with media relations including fulfilling orders for placements, coordinating products returned to inventory.
+
+Maintain cross-functional relationships with sales, customer service and DTC teams to work toward company goals and shared messaging.
+
+Essential Functions Of The Job
+
+Manage social media channels: content development, planning, and community management, aligned with brand objectives in collaboration with cross functional teams.Develop seasonal editorial and social media calendar in collaboration with Go-To-Market schedule, and brand marketing goals.Manage engagement and responses to community concerns and interactions. Coordinate any needed responses to customer concerns. Utilize monitoring tools to compile monthly reports.Apprise teams of community performance, including growth and engagement; recommend social strategies and content based on performance and analytics.Manage communication with all retail malls. Curate images and copy for retail malls to use to promote Pendleton stores in their developments. Coordinate with license partners to promote licensed product in media. Work cross-functionally to implement launch and brand exposure for collaborations. Coordinate with Digital Marketing Manager on all paid social media campaigns. Assist with influencer program including placing orders for product placements, assembling media mailers. Coordinate returns from media and film placements.Back-up for Public Relations and Communications Manager to assist with traditional media placements.
+
+CORE EXPECTATIONS
+
+Experienced in a variety of social media platforms particularly Instagram, Facebook, TikTok, Twitter and LinkedIn including excellent knowledge of social media best practices. Deep understanding of the Pendleton brand, values, image, and voice.Understanding of how content differs on social platforms and ability to tailor content accordingly.Ability to recognize stories/content of interest to Pendleton community.Excellent communication skills and judgement. Ability to write short form copy and meticulous attention to detail for grammar and content. Strong organizational, critical thinking, creativity skills.Basic understanding of social media reporting and scheduling tools.Basic knowledge of Photoshop, Spark, Canva, or other creative software.High attention to detail and ability to manage multiple, competing priorities simultaneously.
+
+BEHAVIORAL
+
+Participate in brainstorming sessionsAble to deliver and take constructive feedback gracefullyTeam orientedResult-focusedFlexible and creative problem solver Open to new tools and solutions 
+
+Qualifications
+
+3 years or more experience in social media for a brand or organization including managing multiple social media channels, posting content, analyzing results.Bachelor’s degree in communications, media, journalism, or similar subject preferred.Experience in fashion, home, consumer products is a plus.Social curiosity and an affinity for popular culture and content.
+
+System Qualifications
+
+Up to date skills in Adobe CS programs including Acrobat, Photoshop and InDesign as well as MS Office skills: Work, Excel, PowerPoint, Outlook. Skills in social analytic and scheduling tools such as Later, Curalate, or others preferred. 
+
+Physical Requirements And Working Environment
+
+This role is based out of our Portland office. Typical office setting using various office machines, examples include computer equipment, printers, copiers, etc.Ability to travelThis position involves some lifting, constant moving, standing, and reaching with arms and hands. Involves standing for at least two consecutive hours, lift at least 30 lbs. Will involve stooping, kneeling, crouching, and climbing ladders. May involve reaching above eye level. Involves close vision, color vision, depth perception, and focus adjustment.
+
+We are an equal opportunity employer. All applicants will be considered for employment without attention to race, color, religion, age, sex, sexual orientation, gender identity, national origin, veteran or disability status."
+12,"Associate Art Director, VM",MARKETING_CREATIVE,"The Associate Art Director, VM Design + Production, is responsible for the design and production of final execution for visual merchandising & print production artwork– spanning all North America retail channels + free-standing stores while maintaining innovative, consistent, and brand appropriate design solutions. This position also designs for a variety of other projects (video monitor updates, event collateral, hyperlocal campaigns, or whatever creative needs arise). The ideal candidate should be fluent in emerging trends within the beauty and retail design industries. Superior 3D conceptualization abilities, problem solving, resourceful, attention to details and time management are key skills for this position. The candidate will also partner with the rest of Creative and Marketing teams to brainstorm solutions and discuss edits. The ideal candidate will be passionate about design, self-sufficient in time management, solution-oriented and resourceful.
+Key Roles and ResponsibilitiesDesigns for Retail Environment, print (90%) and digital (10%) brand materials.Works closely with VM team to carry out creative concepts and design throughout all channels.Is detail oriented and ensures consistent and cohesive design language and formats across all collateral.Manages, organizes, and maintains artworks for flawless file releasing and production.Processes a keen eye for design and ensures that graphics, photo assets, and typographic treatments are executed in an effective and elevated way.Is responsible for managing cropping of lightboxes and work with postproduction houseEnsures brand aesthetics and design standards are upheld and approved assets are being used.Participates actively in team brainstorms and provide ideas.Partners with the VM Design team to collaborate and review ideas for in-store designs.Is responsible for all revisions, including changes to copy and art direction.Catalogs and organizes artwork files (working and final) on the server for future reference and collects organized files to creative operations and vendors.Searches skillfully images within our DAM system, to help curate image selects for designs.Processes a strong understanding of production requirements (die lines, type safety, lives and trim) and digital creative production needs.
+Qualifications5+ years of graphic design and retail production experience. Beauty, fashion, or luxury industries preferredDeep understanding of NA retail environments and visual merchandising graphics and displays (dept stores and specialty multi). to ensure a strong brand presence in a competitive marketplace and implement a consistent look.Responsible for adapting global designs, development and execution of merchandising units related to permanent and seasonal programs as well as POP signage, custom units, and other in-store visuals.Prepare detailed print-ready layout/mechanical files to be submitted to our vendors in a timely manner.with deep understanding of pre-press and print production, both 2D, 3D.Clean elegant design aesthetic with strong understanding of typography, color and composition.Experts in Adobe Creative Suite. Proficient in Teams, Word, PowerPoint, ,SharePoint. Light video editing a plus.Superior organizational skills, ability to work in a fast-paced environment and manage multiple projects with high level of detail and accuracy while remaining calm under pressure.Ability to take art direction and work closely with team members, as well as work independently as a self-starter.Must be able to prioritize and meet deadlines.Desire to think strategically, brainstorm and problem-solve from many angles."
+13,Aircraft Maintenance Training Instructor,EDUCATION,"PSA Airlines is Growing in CANTON, OH!
+PSA Airlines is immediately seeking an Aircraft Maintenance Training Instructor to join our Canton, OH Team!
+
+Aircraft Maintenance Training Instructors are responsible for practically teaching training courses in an informal setting training such as, but not limited to, all aircraft systems & procedures, maintenance paperwork, stores department procedures (including hazardous materials handling/shipping safety), test equipment, composite repair, run/taxi operations & other subjects to Aircraft Maintenance personnel. The AMTI teaches recurrent, informal, test equipment & on-the-job training to company & vendor personnel. They regularly are tasked with researching, developing, implementing, & revising curriculum. Assisting with maintenance, upkeep, security & auditing of training records is a vital aspect of this role, along with maintaining proper completion/ submission of training documentation. The Maintenance Training Instructor will also perform other duties as assigned.
+PSA Aircraft Maintenance Training Instructors Receive: Tier compensation starts at $28.25/hr.,including license premiums!Bonus(up to $12,500 based on experience)Bonus: $5,000Bonus: $5,000 (cash or toolbox valued at $5,000)Relocation Assistance Provided401K w/ company matchAirlines global network Travel privilegesA generous vacation plan (to enjoy your travel perks!)American Airlines Group (AAG) profit-sharing & bonus opportunitiesHealth Plan options w/ UnitedHealthcare Choice Plus network nationwide coverageDental Coverage & Vision plan options (including plan w/ both glasses & contacts every year) Healthcare navigation services (including finding a doctor, scheduling an appointment, understanding medical bills, & free 2nd opinion)Virtual urgent care services accessPlanning & fertility treatmentFamily-friendly services (including gender-affirming care, assistance finding knowledgeable providers, & family planning)Life & AD&D Insurance, Short-term & Long-term Disability, & supplemental life insurance options for spouses & dependent childrenSpending Accounts for both Health Care & Dependent Care servicesEmployee Assistance Program (various services, including 5 free in-person sessions with health care professionals)MORE!
+PSA Aircraft Maintenance Training Instructor Requirements:Must have High school diploma or GEDMust have current FAA Airframe & Powerplant certificationMust have CRJ 700 or 900 aircraft maintenance experienceMust be able to complete PSA Indoctrination training & General Familiarization Must be familiar with applicable Manuals (GMM, AMM, FIM, Wiring diagrams, etc.)Must have a strong ability to utilize MS Office suite & maintenance softwareMust be proficient in the delivery of on-the-job training, presentations, &reportsMust have the ability to travel & work different shifts as requiredMust have a good working knowledge of the Federal Aviation RegulationsMust develop a thorough knowledge of PSA ManualsMust be Run Taxi/Qualified AMA if applicable (within 120 days of hire) Must be Airworthiness Release Qualified (within 120 days of hire)Must be detail oriented w/ ability to work in a fast-paced, multi-functional environmentMust have working knowledge of test equipment, specialized tools & machineryMust be capable of using respirators & other personal protective equipment (i.e., eye & hearing)Must possess/have the ability to obtain a U.S. Passport/equivalent (within 90 days of start date)Must have strong communication skills with the ability to speak, read, & write in EnglishMust be authorized to work in the U.S. without sponsorship
+Why PSA Airlines?As a wholly owned subsidiary of American Airlines and the fastest-growing regional airline in the country, PSA offers a stable career path in aviation with unparalleled opportunities for growth and professional development. Teamwork and drive are at the heart of PSA. We are committed to growing our company where passion is shared, professional excellence is expected, and all people are valued and respected.
+
+ Let your career take off with PSA Airlines"
+14,Registered Nurse - RN - 1:1 School Nurse,HEALTH_FITNESS,"Registered Nurse - RN - 1:1 School Nurse
+CareerStaff Unlimited - Milford, MA
+2024-03-25
+Job Attributes
+Qualifications
+Years of Experience One-Plus Years
+Certifications RN
+Job Features
+Shifts Days
+Shift Length 8
+Registered Nurse - RN - 1:1 School Nurse
+ 
+Invest in your future by discovering a school district in Medway. MA with resources, technology, and opportunities that will positively impact the rest of your healthcare career. Registered nurses are valued members of the care team that are focused on helping students with medically complex conditions to be successful in school!
+ 
+
+Assignment Details: 1:1 nurse for a 10 year old student. This student has multiple medical issues, nurse must ride the bus with student to and from school. Trach experience required. School day is 7:15am-3:30pm Monday - Friday
+ 
+PAY:
+ 
+$1800/Weekly Gross
+ 
+$45.00/Hourly
+ 
+35 hours /Week
+ABOUT CAREERSTAFF UNLIMITED:
+ 
+CareerStaff Unlimited, LLC (""CareerStaff"") is a renowned industry leader in healthcare staffing, managed services, and workforce solutions. For over 30 years, we've connected our clients with talented healthcare professionals to deliver proven excellence in patient care. With a gold star in Joint Commission-certified healthcare services, we offer per diem, local, and travel career opportunities for allied, interim healthcare leadership, nursing, and pharmacy.
+CAREERSTAFF BENEFITS FOR THE RN REGISTERED NURSE:
+  Flexible Day, Night, or Weekend ScheduleMedical, Vision, Dental, and 401(k)Guaranteed Weekly Direct Deposit24/7 Clinical Services Team & Unparalleled SupportBonus Programs available!  
+ 
+Our strong, long-term connections with exclusive healthcare facilities mean a new world of possibilities for your career! Opportunities with CareerStaff put you on an inside track to give you access to more career opportunities and get your dream job faster than going at it alone.
+MORE ABOUT THE RN REGISTERED NURSE POSITION:
+ 
+CareerStaff Unlimited partners with companies around the country to raise the bar in healthcare by setting new standards for quality care and personalized service. Responsibilities for this Registered Nurse opportunity include, but are not limited to:
+  Demonstrate excellence in customer service and public relations to promote a positive professional imageWork independently with attention to detail and possess the necessary knowledge of all aspects of daily operationsFoster a caring environment that respects patient's dignityMaintain a high quality of nursing care for students with psychiatric and mental health illnessesDeliver and evaluate all care providedTake the lead role in case of a medical or psychiatric emergency and therapeutically intervene and de-escalate students as neededContribute to a friendly and fun environment  
+JOB REQUIREMENTS FOR THE RN REGISTERED NURSE:
+  1+ years of recent nursing experience requiredBLS issued through American Heart AssociationMust be eligible to work in the United StatesRN license in state of practice or compact license  
+CareerStaff is proud to be a six-time Great Place to Work™ and Diversity for Social Impact™ certified source of healthcare careers. Our award-winning team of recruitment professionals connects clinicians with unique career opportunities nationwide that match your lifestyle. Premium pay, exclusive benefits, and unparalleled customer service make CareerStaff the top choice for over 6,500 healthcare professionals.
+ 
+CareerStaff Unlimited is proud to practice Equal Employment Opportunity and Affirmative Action (EEO/AA).
+#NE23
+
+ Other Info  
+Job City: MILFORDShift: 7A-3PSetting: CSU MSPOrder ID: 829336Hourly Comp: $45.00Weekly Comp: $1800.00 
+ 
+PI239168972"
+15,Jr. Sous Chef-King Brasserie,CULINARY,"Why We're Here
+
+We believe heartfelt, human connections make people's lives better. Especially the people who work here.
+
+Our founder, Bill Kimpton rebelled against impersonal, generic hospitality that makes people feel disconnected. He initiated a new boutique hotel standard and environment where people could connect, from the heart. That was the goal then, and it is still our purpose today.
+
+Your work here has meaning. You're here to improve the lives of coworkers, guests, owners, communities, and together we make that happen. It's what drives all that we do. Every day you can improve lives in your own, unique way and you can expect the same in return. It all starts with you.
+
+How We're Different
+
+Our San Francisco-born entrepreneurial spirit and zest for life kick started this culture in 1981, and it shines through to this day.
+
+It all flows from you. The lively, rebellious, genuine you - with your diverse background, talents, experiences, and plucky personality - is fully welcome, and celebrated here. Because we know that when people can be themselves at work, they shine.
+
+That's what we seek out and celebrate. It's people of all kinds who share a knack for creativity and self-leadership. People who don't need to be told what to do to get things done. People who have an innate passion for making others' lives better.
+
+It adds up to a work environment that's a bit quirky, irreverent, exciting, uncommon, empowering, and downright exceptional. Guests feel it; you'll feel it too.
+
+What You'll Do
+
+Provide restaurant guests excellent food quality, consistency, reasonable prices, in an attractive environment, and with professional service. Lead culinary functions to meet food quality goals, meet financial goals, facilities maintenance, and personnel development objectives.
+
+Some Of Your Responsibilities Include
+
+Lead kitchen staff and coordinate food orders, supervise food prep and cooking by checking food plating, temperature, and portion sizes.Train kitchen staff on prep work and food plating techniques.Store food products in compliance with safety practices.Maintain sanitation and safety standards in the kitchen area.Assist with scheduling all kitchen staff.Promote all kitchen health and safety rules.Price menu items in collaboration with the Restaurant Manager; order food supplies and kitchen equipment; keep weekly and monthly cost reports as needed.Encourage and support team members in an effort to further their growth and development.We all wear multiple hats here at Kimpton. You may need to take on responsibilities outside of this job post at times, as we all do.
+
+What You Bring
+
+1 year of experience in a related or supportive role is preferred.Expertise in food product, presentation, quality and preparation along with menu concept and design.Time management and organizational ability required for high quality food production.Ability to work with minimal direction or supervision to complete assigned tasks.Excellent written communication and presentation skills.Highly motivated and flexible, with the ability to take initiative.Flexible schedule, able to work mornings, nights, holidays, and weekends when needed.Food Handler Certification (if applicable).
+
+Differences make a difference. We are committed to creating a culture that reflects the diversity of our hotel and restaurant guests. With that goal in mind, we encourage each of our employees to understand, accept, and celebrate differences among people. That includes different personalities, lifestyles, work styles, education, and experience. We also welcome and embrace people of all races, ethnicities, ages, religions, physical abilities, sexual orientation, gender identities and genders. For our complete EEO policy click here.
+
+Be Yourself. Lead Yourself. Make it Count."
+16,Document Review Attorney,LEGAL,"LHH Recruitment Solutions is seeking to fill Document Review Attorney roles. The project is expected to last 3-4 months and is hybrid (1 or 2 days on-site) in Roseland, NJ.
+ResponsibilitiesPerform first and second level review of documentsCode documents and apply redactionsFlag relevant records within the systemCreate privilege logs
+Qualifications3+ years of experience as a document reviewerKnowledge of litigation requiredJ.D. and licensed in any state, reside in NJ/PA/NYExperience with Everlaw and Relativity
+Pay is $30/hr
+Benefit offerings include medical, dental, vision, life insurance, short-term disability, additional voluntary benefits, EAP program, commuter benefits and 401K plan. Our program provides employees the flexibility to choose the type of coverage that meets their individual needs. Available paid leave may include Paid Sick Leave, where required by law; any other paid leave required by Federal, State, or local law; and Holiday pay upon meeting eligibility criteria.
+Equal Opportunity Employer/Veterans/Disabled. To visit our website or apply to other jobs online, visit https://www.lhh.com/us/en/solutions/recruitment-solutions/."
+17,"Construction Inspector, Field Inspector, Asst. Superintendent, QA/QC",CONSTRUCTION,"This is ""that job"", as in, ""how did he/she get THAT job!?""
+For those who love field work and construction sites, but not breaking your back or running yourself ragged, Multivista's technology-spin on traditional field work is a unique opportunity that your buddies will envy. We are ramping up awesome new teams in our southwest markets, with immediate entry level positions here in UT:
+Who you are:You currently reside in the Salt Lake City Metro area and you know your way aroundYou have at least 2 years of field work experience and you like itEarly experience in inspections, surveying, superintendent work or project management is greatYou can read construction drawings and documentsYou can keep yourself organized and on timeYou are equal parts team player and lone wolfYou have a valid in-state driver's license, clean driving record, and reliable transportationYou can confidently operate a computer, tablet, and smartphone and have a working knowledge of Microsoft Office Suite and the ability to learn new software
+What We Provide:An entry-level position and a passport to experience some of the most dynamic construction projects in your city, up close and personalA growth path for learning skills with high-end cameras, specialized cutting-edge imaging, laser scanning, drones and other cool techOpportunity to become part of a rapidly growing industry that will build your experience in the future of constructionBase salaries starting at $40,000/yearComprehensive and ongoing training to get you up to speedAll the gear you will needGroup health, dental and vision benefits401(k)Generous PTO
+Who We Are:
+Multivista, part of Hexagon AB, has been contracted on billions of square feet of construction projects worldwide and is trusted by the industry's leading companies to mitigate risk, create efficiencies, and deliver a higher level of project visibility throughout a building's lifecycle.
+Multivista offers a full suite of digital imaging and reality capture services on an intuitive cloud-based website platform with local boots-on-the-ground data capture throughout the US and beyond. Using specialized cameras, laser scanning, drones, streaming webcams, video and virtual walkthroughs, we deliver interactive as-builts that link inspection data directly to floorplans to capture every project detail with exceptional clarity.
+Visit HTTP://www.multivista.com for more information."
+18,Aircraft Technician,AVIATION,"POSITION SUMMARY: Plans, fabricates, installs, assembles, repairs, operates, tests, and troubleshoots systems on VIP aircraft in accordance with technical manuals, engineering drawings, and FAA regulations.  ESSENTIAL JOB FUNCTIONS: Read, interpret and understand blueprints and other documents to accurately determine and plan the work steps to be performed. Fabricate and install parts and assemblies per drawing or structural repair manual. Perform the operations of testing and troubleshooting aircraft systems utilizing an educational level of knowledge, skills and understanding about integrated systems. Anticipate, specify, develop, implement, and maintain tools used on aircraft systems. Work directly with engineering to help facilitate installations. Observe company rules and regulations, including housekeeping and proper use of safety methods and the safe operation of equipment. Adheres to all recordkeeping requirements and paperwork to ensure work is performed in accordance with stated documents. Complete all sign offs and component removal/installation sheets at time task is performed but prior to end of shift. Other duties as assigned not specifically stated herein.  MINIMUM QUALIFICATIONS, EDUCATION, EXPERIENCE, LICENSES, ETC: High school diploma, or GED. Relevant trade school attendance is a plus.Advanced knowledge of the systems installation process as it specifically relates to the corporate aviation industry, in a completions environment. 6 years systems installation experience, preferably in the corporate aviation completion environment. Ability to read, write, speak, and understand the English language."
+19,"Assistant, Mechanic/Technician Landfill",AUTOMOBILE,"Job Description
+
+As an EEO/Affirmative Action Employer, all qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, age, national origin, disability, or veteran status.
+
+Tired of just doing preventative maintenance or working only on engines? Are you ready to take the next step and work on equipment that requires a high level of skill - hydraulics, electrical, diagnostics - using modern maintenance practices and technologies? Are you looking for that right opportunity which will allow you to use and be rewarded for your skills and ability, and provide opportunity for growth? Our Mechanics are trained to provide superior maintenance on both diesel equipment and, at some locations, on our growing fleet of CNG trucks. We care about our Mechanic’s safety and show it by demanding solid safety practices of all our Mechanics and managers. Pride, safety, training, growth, opportunity, great benefits, rewards – check us out, we may be the company for you.
+
+I. Job Summary
+
+Works under direct supervision and follows established procedures to accomplish assigned tasks. Performs minor repairs and limited preventive maintenance (PM) on assigned equipment.
+
+II. Essential Duties And Responsibilities
+
+To perform this job successfully, an individual must be able to perform the following tasks.
+
+ Performs all work in accordance with established safety procedures.  Performs minor repairs and assigned preventive maintenance services.  Completes required paperwork utilizing fleet maintenance software program associated with repairing vehicles, documenting parts usage, and accounting for repair times.  Assists in the repair and adjustment of equipment.  Washes vehicles and equipment.  Conducts safety checks on vehicles.  Assists senior Mechanics in the completion of project work.  Assists with service calls for breakdowns.  Performs other maintenance related work as required.  Maintains a clean, safe work area in compliance with Corporate / OSHA Standards. 
+
+
+
+III. Supervisory Responsibilities
+
+This job has no supervisory duties.
+
+IV. Qualifications
+
+The requirements listed below are representative of the qualifications necessary to perform the job.
+
+ Education and Experience Education: Not required.  Experience: No prior work experience required.  Certificates, Licenses, Registrations or Other Requirements Valid driver’s license and must have a clean driving record.  Must be at least 18 years of age  Legally eligible to work in the United States.  Ability to perform physical requirements of the position with or without reasonable accommodations.  Successfully complete pre-employment drug screen and physical.  Other Knowledge, Skills or Abilities Required None required.  Work Environment Listed below are key points regarding environmental demands and work environment of the job. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions of the job.  Required to use motor coordination with finger dexterity (such as keyboarding, machine operation, etc.) most of the work day;  Required to exert physical effort in handling objects less than __ pounds most of the work day;  Required to be exposed to physical occupational risks (such as cuts, burns, exposure to toxic chemicals, etc.) often;  Required to be exposed to physical environment which involves dirt, odors, noise, weather extremes or similar elements often; 
+
+
+
+Normal setting for this job is: repair/maintenance shop.
+
+Note: The level of physical effort may vary from site to site and in some cases be greater or lesser than documented here.
+
+Benefits
+
+At Waste Management, each eligible employee receives a competitive total compensation package including Medical, Dental, Vision, Life Insurance and Short Term Disability. As well as a Stock Purchase Plan, Company match on 401K, and more! Our employees also receive Paid Vacation, Holidays, and Personal Days. Please note that benefits may vary by site.
+
+If this sounds like the opportunity that you have been looking for, please click ""Apply.”
+
+About Us
+
+ ABOUT WM
+
+WM ( WM.com ) is North America’s largest comprehensive waste management environmental solutions provider. Previously known as Waste Management and based in Houston, Texas, WM is driven by commitments to put people first and achieve success with integrity. The company, through its subsidiaries, provides collection, recycling and disposal services to millions of residential, commercial, industrial and municipal customers throughout the U.S. and Canada. With innovative infrastructure and capabilities in recycling, organics and renewable energy, WM provides environmental solutions to and collaborates with its customers in helping them achieve their sustainability goals. WM has the largest disposal network and collection fleet in North America, is the largest recycler of post-consumer materials and is the leader in beneficial reuse of landfill gas, with a growing network of renewable natural gas plants and the most gas-to-electricity plants in North America. WM’s fleet includes nearly 11,000 natural gas trucks – the largest heavy-duty natural gas truck fleet of its kind in North America – where more than half are fueled by renewable natural gas. To learn more about WM and the company’s sustainability progress and solutions, visit Sustainability.WM.com .
+
+Organization
+
+What is the value of a WM job? At WM we know that the value of a WM job is more than a paycheck. It’s a way to create opportunities for you and your family. This is why we are constantly working to make WM a great place to work and grow a career. We Are WM is what defines the perks of being in the WM family – from benefits, to resources and engagement activities.
+
+We are People First. We are Committed to Your Growth. We Are Investing in You. We are a Family. We are Stable. We are Always Working for a Sustainable Tomorrow."
