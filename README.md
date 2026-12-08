@@ -11,7 +11,6 @@ Each task lives in its own folder with source code, a README and screenshots.
 |4|Resume-Screening-System|✅ Done|[Task-04-Resume-Screening-System](./Task-04-Resume-Screening-System)|
 |5|Stock-Market-Prediction-System|✅ Done|[Task-05-Stock-Market-Prediction-System](./Task-05-Stock-Market-Prediction-System)|
 |6|Coming soon|⏳|–|
-|||||
 
 ## Tech stack
 
