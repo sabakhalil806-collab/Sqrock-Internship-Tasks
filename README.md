@@ -8,7 +8,7 @@ Each task lives in its own folder with source code, a README and screenshots.
 | 1 | Sales Forecasting System | ✅ Done | [Task-01-Sales-Forecasting-System](./Task-01-Sales-Forecasting-System) |
 | 2 | Student Performance Predictor | ✅ Done | [Task-02-Student-Performance-Predictor](./Task-02-Student-Performance-Predictor) |
 | 3 | Customer-Churn-Prediction | ✅ Done | [Task-03-Customer-Churn-Prediction](./Task-03-Customer-Churn-Prediction) |
-| 4 | Coming soon | ⏳ | – |
+| 4 | Resume-Screening-System | ✅ Done | – |[Task-04-Resume-Screening-System](./Task-03-Customer-Churn-Prediction) | 
 | 5 | Coming soon | ⏳ | – |
 | 6 | Coming soon | ⏳ | – |
 | 7 | Coming soon | ⏳ | – |
